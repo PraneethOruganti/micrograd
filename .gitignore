@@ -1,0 +1,4 @@
+.venv/
+micrograd/
+
+!micrograd.ipynb
